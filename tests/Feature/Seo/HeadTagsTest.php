@@ -112,6 +112,14 @@ class HeadTagsTest extends TestCase
         $this->assertNotEmpty($faq['mainEntity'][0]['acceptedAnswer']['text']);
     }
 
+    public function test_a_homepage_without_admin_schema_still_gets_its_faq(): void
+    {
+        $blocks = $this->blocks(HeadTags::complete('<title>Home</title>', 'homepage', [], 'https://example.test', 'en_US'));
+
+        $this->assertCount(1, $blocks);
+        $this->assertSame('FAQPage', $blocks[0]['@graph'][0]['@type']);
+    }
+
     public function test_body_h1s_become_h2s_that_keep_their_size(): void
     {
         $this->assertSame('<h2 class="h1">A</h2><h2 class="h1 big" id="x">B</h2><p>c</p>', Headings::demoteH1('<h1>A</h1><H1 class="big" id="x">B</H1><p>c</p>'));

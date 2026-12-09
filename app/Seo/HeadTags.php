@@ -47,13 +47,15 @@ final class HeadTags
                 $add[] = '<meta name="twitter:card" content="' . ($image !== '' ? 'summary_large_image' : 'summary') . '">';
             }
 
-            $graph = null;
+            $graphs = [];
             if (stripos($head, 'application/ld+json') === false) {
-                $graph = PageSchema::forPage($route, $data, $title, $description, $canonical);
-            } elseif ($route === 'homepage' && stripos($head, '"FAQPage"') === false) {
-                $graph = PageSchema::homeFaq($lang, $canonical);
+                $graphs[] = PageSchema::forPage($route, $data, $title, $description, $canonical);
             }
-            if ($graph) {
+            // The homepage's schema is an admin field; its FAQ is added beside it.
+            if ($route === 'homepage' && stripos($head, '"FAQPage"') === false) {
+                $graphs[] = PageSchema::homeFaq($lang, $canonical);
+            }
+            foreach (array_filter($graphs) as $graph) {
                 $add[] = '<script type="application/ld+json">' . json_encode(
                     ['@context' => 'https://schema.org', '@graph' => $graph],
                     JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP
