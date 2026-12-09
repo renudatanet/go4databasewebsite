@@ -148,7 +148,7 @@
     @if($mobile_nav_css)
     <style>{!! $mobile_nav_css !!}</style>
     @else
-    <link rel="stylesheet" href="{{asset('assets/frontend/css/mobile-nav.css?v=1')}}">
+    <link rel="stylesheet" href="{{asset('assets/frontend/css/mobile-nav.css?v=2')}}">
     @endif
     <script src="{{asset('assets/frontend/js/mobile-nav.js?v=2')}}" defer></script>
 
