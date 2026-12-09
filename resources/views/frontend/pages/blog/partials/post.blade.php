@@ -33,7 +33,8 @@
     }
     $updated = $blog_post->updated_at ?? $blog_post->created_at;
     $url = route('frontend.blog.single', $blog_post->slug);
-    $toc_items = $toc['toc'] ?? [];
+    // Headings with no words are dropped from the body below, so from the contents too.
+    $toc_items = array_values(array_filter($toc['toc'] ?? [], fn ($item) => trim(str_replace("\u{00A0}", ' ', (string) ($item['title'] ?? ''))) !== ''));
     $toc_title = $text('toc_title', 'Table of Contents');
     // Images in the article load as they come into view; the lead image
     // above them is the one the page waits for. Empty paragraphs the editor
@@ -58,6 +59,13 @@
     // Some posts use Heading 1 for their sections; the title above is the
     // page's one H1, so those become H2 (ids kept, the contents still link).
     $body = preg_replace('/<(\/?)h1\b/i', '<$1h2', $body);
+    // Headings with no words in them (an empty H3 left by the editor) are
+    // dropped, as empty paragraphs are; search engines and assistants read
+    // them as sections with no title.
+    $body = preg_replace('/<(h[2-6])\b[^>]*>(?:\s|&nbsp;|&#160;|\x{00A0}|<br\s*\/?>|<\/?(?:span|strong|b|em|i|u|font)\b[^>]*>)*<\/\1>/iu', '', $body) ?? $body;
+    // The blog agent once left its "URL Slug: …" note at the top of a post,
+    // where it became the first words an assistant quotes.
+    $body = preg_replace('/(>\s*)URL Slug:\s*[a-z0-9][a-z0-9\-]*\s*/iu', '$1', $body) ?? $body;
     $faqs = collect($blog_post->faqs ?? [])->filter(function ($faq) {
         return is_array($faq) && trim((string) ($faq['question'] ?? '')) !== '' && trim((string) ($faq['answer'] ?? '')) !== '';
     })->values();

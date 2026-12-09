@@ -486,6 +486,35 @@ two-level 2026-11-19 at the user's request ("no third layer"):
   route** on the dev server; live serves `public_html`, which has no such
   file. Test the real one through the kernel or `tests/Feature/Sitemaps`.
 
+## SEO head and structured data (`App\Seo`, 2026-12-09, AEO/GEO audit)
+
+- `partials/header.blade.php` captures what `partials/og-meta` prints and
+  passes it through `App\Seo\HeadTags::complete()`, which only **adds** what
+  is missing: og:title/description/url/type/site_name, og:image (General
+  Settings' site OG image), twitter:card, a tidied `<title>`. Anything a page
+  already prints wins. Failures are reported and the head is printed as is.
+- Pages whose head has no JSON-LD get one graph from `App\Seo\PageSchema`
+  (route-name map: about, contact, FAQ, pricing with an Offer per priced
+  plan, lists index, authors index and author pages with Person, email
+  verifier, custom Pages records). An admin schema field that is filled still
+  wins. The homepage also gets an FAQPage from Homepage content's FAQ list.
+  /faq's FAQPage is microdata on `.fq-main` (don't add a JSON-LD one too).
+- One Organization: `App\Seo\Organization` (id `{site}/#organization`,
+  with the slash; og-meta, the blog listing and JobSchema were changed to the
+  same ids). The company facts in it (phone etc.) are the ones the old blocks
+  used; change them there once the facts are agreed.
+- b2c pages: Service, not Product, and no more invented aggregateRating.
+- Custom pages: a body `<h1>` becomes `<h2 class="h1">` when the breadcrumb
+  (which holds the page's H1) is shown (`App\Seo\Headings`).
+- Blog posts drop empty headings and a "URL Slug: …" note at render.
+- `pages_sitemap.xml`'s date in the index is the newest of its pages
+  (`App\Sitemaps\PageDates`, also used by the pages sitemap itself).
+- Live data fixes: migration `2026_12_09_000000_fix_placeholder_seo_texts`
+  (exact-text guarded; backup in `storage/app/seo-fixes/`; rollback restores).
+- `/llms.txt` is a static file served from `public_html` (copy in git at
+  `public/llms.txt`); it is not generated. Re-check its links after URL changes.
+- Tests: `vendor/bin/phpunit tests/Feature/Seo`.
+
 ## Page Manage: every page in one place (`/admin-home/page-manage`)
 
 Built 2026-11-19 at the user's request ("one section, and inside all the

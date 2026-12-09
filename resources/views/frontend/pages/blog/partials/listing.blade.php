@@ -58,8 +58,8 @@
                     'url' => $page_url,
                     'name' => $heading,
                     'description' => $lead ?: null,
-                    'isPartOf' => ['@id' => $site_url . '#website'],
-                    'publisher' => ['@id' => $site_url . '#organization'],
+                    'isPartOf' => ['@id' => $site_url . '/#website'],
+                    'publisher' => ['@id' => $site_url . '/#organization'],
                     'mainEntity' => ['@id' => $page_url . '#articles'],
                 ]),
                 [

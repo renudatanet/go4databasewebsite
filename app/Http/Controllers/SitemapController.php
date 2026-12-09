@@ -74,7 +74,8 @@ class SitemapController extends Controller
     }
         private function getPagesLastModified()
     {
-        return $this->formatLastMod(Page::max('updated_at'));
+        // Every page in pages_sitemap.xml, not only the custom ones.
+        return (new \App\Sitemaps\PageDates())->newest();
     }
      private function getB2CLastModified()
     {

@@ -24,7 +24,7 @@
                                     <!-- <span class="product-meta pricing">
                                          <span id="unit">1</span> <span id="uom">Piece</span>
                                     </span> -->
-                                    <h3 class="product-title title"></h3>
+                                    <p class="product-title title h3"></p>{{-- a <p>: the empty heading was on every page --}}
                                     <div>
                                         <span class="availability is_available text-success"></span>
                                     </div>

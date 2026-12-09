@@ -1,0 +1,115 @@
+# Go4Database
+
+> Go4Database is an AI-powered B2B/B2C lead generation and business contact search platform with a database of 400M+ global business contacts (including 130M+ verified mobile numbers) spanning 9,000+ industries. It lets small businesses, startups, freelancers, and sales/marketing teams filter, build, and export real-time verified email and mailing lists by industry, job title/decision-maker level, profession, company, and location, plus a bulk Email Verifier to clean lists and improve deliverability before sending campaigns.
+
+## Product
+
+- [Homepage](https://www.go4database.com): AI lead generation and B2B/B2C contact database overview, plans, and free-leads signup
+- [Pricing](https://www.go4database.com/pricing): Free Trial, Nano, Micro (Active), and Mega (custom) plans, priced by monthly/yearly contact volume, users, and organizations
+- [Email Finder](https://www.go4database.com/email-finder): Find a professional's work email address from their name and company
+- [Email Verifier](https://www.go4database.com/email-verifier): Bulk email list verification — syntax, MX record, domain health, disposable email, spam-trap, catch-all, greylist, SMTP, mailbox existence, role-account, and hard-bounce checks
+- [Login / App](https://app.go4database.com/login): Sign in to the Go4Database platform to build and export lists
+- [Reseller Program](https://www.go4database.com/reseller): Partner/reseller program for distributing Go4Database data and services
+- [Affiliate Program](https://www.go4database.com/affiliate): Recurring commission for referring customers to Go4Database
+- [Database Affiliate Program](https://www.go4database.com/database-affiliate): Older affiliate program page
+
+## B2B Email & Mailing Lists
+
+Verified, filterable B2B contact lists browsable by industry, decision-maker/role, profession, education, and business type. Hub page: [All lists by industry](https://www.go4database.com/list)
+
+### By Industry
+- [Industry Mailing List](https://www.go4database.com/list/industry) — master hub for all industry lists
+- [Healthcare Industry Email List](https://www.go4database.com/list/healthcare) · [Hospitals Mailing List](https://www.go4database.com/list/healthcare/hospitals) · [Pharmaceutical Companies Email List](https://www.go4database.com/list/healthcare/pharmaceutical-companies) · [Medical Device Manufacturers Email List](https://www.go4database.com/list/healthcare/medical-device-manufacturers) · [Biotechnology Firms Email List](https://www.go4database.com/list/healthcare/biotechnology-companies) · [Clinical Trial Organizations Email List](https://www.go4database.com/list/healthcare/clinical-research-organizations) · [Diagnostic Imaging Centers Email List](https://www.go4database.com/list/healthcare/diagnostic-imaging-centers) · [Health Insurance Companies Mailing List](https://www.go4database.com/list/healthcare/health-insurance-providers) · [Medical Staffing Agencies Mailing List](https://www.go4database.com/list/healthcare/staffing-agencies) · [Medical Supply Vendors Email List](https://www.go4database.com/list/healthcare/medical-supply-wholesalers) · [Ambulatory Surgery Centers Mailing List](https://www.go4database.com/list/healthcare/ambulatory-surgical-centers) · [Clinics & Health Centers Email List](https://www.go4database.com/list/healthcare/community-health-centers) · [Dialysis Centers Email List](https://www.go4database.com/list/healthcare/dialysis-centers) · [Home Healthcare Providers Email List](https://www.go4database.com/list/healthcare/home-care-agencies) · [Physical Therapy Centers Email List](https://www.go4database.com/list/healthcare/physical-therapy-clinics) · [Mental Health Centre Email List](https://www.go4database.com/list/healthcare/mental-health-counseling-centers) · [Senior Care Centers Email List](https://www.go4database.com/list/healthcare/non-medical-senior-care-agencies) · [Nursing Homes Email List](https://www.go4database.com/list/healthcare/nursing-homes)
+- [Real Estate Industry List](https://www.go4database.com/list/real-estate)
+- [IT Industry Mailing List](https://www.go4database.com/list/technology) · [IT Decision Makers Data (CIO, CTO)](https://www.go4database.com/list/business/it-decision-makers)
+- [List for Financial Services](https://www.go4database.com/list/banking-finance)
+- [Manufacturing Industry List](https://www.go4database.com/list/manufacturing) · [Oil & Gas Industry Email List](https://www.go4database.com/list/oil-gas)
+- [Retail Industry Email List](https://www.go4database.com/list/retail) · [Restaurant Industry List](https://www.go4database.com/list/restaurant)
+- [Hospitality Industry Email List](https://www.go4database.com/list/hospitality) · [List for Travel Business](https://www.go4database.com/list/travel)
+- [Startups Email List](https://www.go4database.com/list/startup)
+- [All Industries Directory](https://www.go4database.com/b2b/industries)
+
+### By Physician / Medical Specialty
+- [Physicians Mailing List](https://www.go4database.com/list/healthcare/physician) · [Dentists Mailing List](https://www.go4database.com/list/healthcare/dentist) · [Dermatologists Mailing List](https://www.go4database.com/list/healthcare/dermatologist) · [Pediatricians Mailing List](https://www.go4database.com/list/healthcare/pediatrician) · [Neurologists Mailing List](https://www.go4database.com/list/healthcare/neurologist) · [Anesthesiologists Mailing List](https://www.go4database.com/list/healthcare/anesthesiologist) · [Gynecologist Mailing List](https://www.go4database.com/list/healthcare/gynecologist) · [Orthopedic Surgeons Mailing List](https://www.go4database.com/list/healthcare/orthopedic-surgeon)
+- (See also state/city-level directories under [Healthcare lists](https://www.go4database.com/list/healthcare) covering 30+ additional specialties such as neurosurgeons, urologists, endocrinologists, pulmonologists, radiologists, and psychiatrists)
+
+### By Decision-Maker / Job Title
+- [C-Level Email List](https://www.go4database.com/list/business/c-level) · [Decision Makers Mailing List](https://www.go4database.com/list/business/decision-makers) · [VP and Director Level Contacts](https://www.go4database.com/list/business/director)
+- [CEO Email List](https://www.go4database.com/list/business/ceo) · [CFO Email List](https://www.go4database.com/list/business/cfo) · [CMO Email List](https://www.go4database.com/list/business/cmo)
+- [HR Decision Makers Contact Database](https://www.go4database.com/list/business/hr-head)
+- [Marketing Decision Maker List](https://www.go4database.com/list/business/marketing-decision-makers)
+- [Founder-Director List](https://www.go4database.com/list/business/founder)
+
+### By Geography
+- [Global Email List](https://www.go4database.com/list/global) · [US Business Email List](https://www.go4database.com/list/business) · [Free Email Mailing List](https://www.go4database.com/b2b/free-email-mailing-list) · [Internationals Directory](https://www.go4database.com/b2b/internationals)
+
+## Programmatic Contact Lists (by industry/role/state/city)
+
+Large-scale, filterable list pages generated for very specific niches, US states, and major cities — primarily under Healthcare and Real Estate. Hub pages:
+
+## B2C / Consumer Lists
+
+- [Consumer Email List (Gmail)](https://www.go4database.com/b2c/consumer-email-list-gmail)
+- [IT Recruiter Mailing List](https://www.go4database.com/list/business/it-recruiter)
+- [Marketing Manager List](https://www.go4database.com/list/business/marketing-manager)
+- [Oil & Gas Industry Email List (B2C)](https://www.go4database.com/b2c/oil-%26-gas-industry-email-list)
+
+## Blog / Learning Center
+
+Hub: [Blog](https://www.go4database.com/blog). Key clusters:
+
+### Lead Generation & B2B Sales
+- [B2B Lead Generation](https://www.go4database.com/blog/b2b-lead-generation) · [B2B Lead Generation Companies](https://www.go4database.com/blog/b2b-lead-generation-companies) · [Lead Generation Guide](https://www.go4database.com/blog/lead-generation-guide) · [Lead Generation Companies USA](https://www.go4database.com/blog/lead-generation-companies-usa) · [Sales Lead Generation](https://www.go4database.com/blog/sales-lead-generation) · [Marketing Lead Generation](https://www.go4database.com/blog/marketing-lead-generation) · [Sales Leads](https://www.go4database.com/blog/sales-leads) · [Business Leads](https://www.go4database.com/blog/business-leads) · [Marketing ROI](https://www.go4database.com/blog/marketing-roi)
+- [Buy Email List](https://www.go4database.com/blog/buy-email-list) · [Buy Leads](https://www.go4database.com/blog/buy-leads) · [Is It Illegal to Buy Email Lists?](https://www.go4database.com/blog/is-it-illegal-to-buy-email-lists) · [Targeted Email List](https://www.go4database.com/blog/targeted-email-list) · [B2B Mailing List](https://www.go4database.com/blog/b2b-mailing-list) · [Business Mailing List](https://www.go4database.com/blog/business-mailing-list) · [Mailing List](https://www.go4database.com/blog/mailing-list) · [Marketing Mailing List](https://www.go4database.com/blog/marketing-mailing-list) · [Best Mailing List Provider](https://www.go4database.com/blog/best-mailing-list-provider) · [Email List Provider](https://www.go4database.com/blog/email-list-provider) · [B2B Database Providers](https://www.go4database.com/blog/b2b-database-providers) · [B2B Data Providers](https://www.go4database.com/blog/b2b-data-providers)
+- [List Building Tools](https://www.go4database.com/blog/list-building-tools) · [Email Finder Tools](https://www.go4database.com/blog/email-finder-tools) · [Best Email Finder](https://www.go4database.com/blog/best-email-finder) · [Email List Verify](https://www.go4database.com/blog/email-list-verify) · [Female Multi-Channel Mailing Lists](https://www.go4database.com/blog/female-multi-channel-mailing-lists)
+- [Cold Email](https://www.go4database.com/blog/cold-email) · [Cold Outreach Email Template](https://www.go4database.com/blog/cold-outreach-email-template) · [Cold Email AI](https://www.go4database.com/blog/cold-email-ai) · [LinkedIn Sales Navigator](https://www.go4database.com/blog/linkedin-sales-navigator)
+
+### Email Marketing
+- [Email Marketing](https://www.go4database.com/blog/email-marketing) · [Email Marketing Services](https://www.go4database.com/blog/email-marketing-services) · [Email Marketing Campaign](https://www.go4database.com/blog/email-marketing-campaign) · [Email Marketing for Small Business](https://www.go4database.com/blog/email-marketing-for-small-business) · [B2B Email Marketing Strategies](https://www.go4database.com/blog/b2b-email-marketing-strategies) · [Best Email Marketing Platforms](https://www.go4database.com/blog/best-email-marketing-platforms) · [Free Email Marketing Tools](https://www.go4database.com/blog/free-email-marketing-tools) · [AI Email Marketing](https://www.go4database.com/blog/ai-email-marketing) · [Email Deliverability](https://www.go4database.com/blog/email-deliverability) · [Business Email](https://www.go4database.com/blog/business-email)
+
+### Competitor & Tool Comparisons / Pricing Guides
+- [Apollo.io vs Go4Database](https://www.go4database.com/blog/apollo-io-vs-go4database) · [Go4Database vs ZoomInfo](https://www.go4database.com/blog/go4database-vs-zoominfo) · [Go4Database vs Lusha](https://www.go4database.com/blog/go4database-vs-lusha)
+- [What is ZoomInfo](https://www.go4database.com/blog/what-is-zoominfo) · [ZoomInfo Reviews](https://www.go4database.com/blog/zoominfo-reviews) · [ZoomInfo Pricing](https://www.go4database.com/blog/zoominfo-pricing) · [ZoomInfo Alternatives](https://www.go4database.com/blog/zoominfo-alternatives)
+- [Apollo vs ZoomInfo](https://www.go4database.com/blog/apollo-vs-zoominfo) · [Apollo Pricing](https://www.go4database.com/blog/apollo-pricing) · [Apollo.io Alternatives](https://www.go4database.com/blog/apollo-io-alternatives)
+- [Hunter vs ZoomInfo](https://www.go4database.com/blog/hunter-vs-zoominfo) · [Hunter Pricing](https://www.go4database.com/blog/hunter-pricing) · [Hunter Alternatives](https://www.go4database.com/blog/hunter-alternatives)
+- [Lusha vs ZoomInfo](https://www.go4database.com/blog/lusha-vs-zoominfo) · [Lusha Pricing](https://www.go4database.com/blog/lusha-pricing) · [Lusha Alternatives](https://www.go4database.com/blog/lusha-alternatives)
+- [RocketReach vs ZoomInfo](https://www.go4database.com/blog/rocketreach-vs-zoominfo) · [RocketReach Pricing](https://www.go4database.com/blog/rocketreach-pricing) · [RocketReach Alternatives](https://www.go4database.com/blog/rocketreach-alternatives)
+- [Uplead vs ZoomInfo](https://www.go4database.com/blog/uplead-vs-zoominfo) · [Cognism Alternatives](https://www.go4database.com/blog/cognism-alternatives) · [Saleshandy vs ZoomInfo](https://www.go4database.com/blog/saleshandy-vs-zoominfo) · [Saleshandy Alternatives](https://www.go4database.com/blog/saleshandy-alternatives)
+- [Mailchimp Review](https://www.go4database.com/blog/mailchimp-review) · [Mailchimp Pricing](https://www.go4database.com/blog/mailchimp-pricing) · [Mailchimp Alternatives](https://www.go4database.com/blog/mailchimp-alternatives) · [What is Mailchimp](https://www.go4database.com/blog/what-is-mailchimp) · [GetResponse vs Mailchimp](https://www.go4database.com/blog/getresponse-vs-mailchimp) · [Klaviyo vs Mailchimp](https://www.go4database.com/blog/klaviyo-vs-mailchimp) · [Brevo vs Mailchimp](https://www.go4database.com/blog/brevo-vs-mailchimp)
+
+### Data Brokers & Data Privacy
+- [What Is a Data Broker](https://www.go4database.com/blog/what-is-a-data-broker) · [Data Broker Sites](https://www.go4database.com/blog/data-broker-sites) · [Data Broker Companies](https://www.go4database.com/blog/data-broker-companies) · [How Data Brokers Work](https://www.go4database.com/blog/data-brokers-how-they-work) · [Data Brokers Guide](https://www.go4database.com/blog/data-brokers-guide) · [Data Brokers vs Credit Bureaus](https://www.go4database.com/blog/data-brokers-vs-credit-bureaus) · [Remove Data From Data Brokers](https://www.go4database.com/blog/remove-data-from-data-brokers)
+
+### CMS & Website Platform Guides
+- [Content Management System Guide](https://www.go4database.com/blog/content-management-system-guide) · [Content Management Software](https://www.go4database.com/blog/content-management-software) · [CMS Platforms](https://www.go4database.com/blog/cms-platforms) · [Open Source CMS Platforms](https://www.go4database.com/blog/open-source-cms-platforms) · [How to Choose a CMS](https://www.go4database.com/blog/how-to-choose-cms) · [Headless CMS vs Traditional CMS](https://www.go4database.com/blog/headless-cms-vs-traditional-cms) · [WordPress CMS](https://www.go4database.com/blog/wordpress-cms) · [Drupal CMS](https://www.go4database.com/blog/drupal-cms) · [Contentful CMS](https://www.go4database.com/blog/contentful-cms) · [WordPress vs Joomla](https://www.go4database.com/blog/wordpress-vs-joomla) · [WordPress vs Drupal](https://www.go4database.com/blog/wordpress-vs-drupal) · [WordPress vs Webflow](https://www.go4database.com/blog/wordpress-vs-webflow) · [WordPress vs Wix](https://www.go4database.com/blog/wordpress-vs-wix) · [WordPress vs Squarespace](https://www.go4database.com/blog/wordpress-vs-squarespace) · [Prebuilt vs Custom Websites](https://www.go4database.com/blog/prebuilt-vs-custom)
+
+### Blog Category Pages
+- [Marketing](https://www.go4database.com/blog/Marketing) · [Healthcare](https://www.go4database.com/blog/Healthcare) · [Cold Outreach](https://www.go4database.com/blog/cold-outreach) · [B2B Sales](https://www.go4database.com/blog/b2b-sales) · [Lead Generation](https://www.go4database.com/blog/lead-generation) · [Lead Generation Agencies](https://www.go4database.com/blog/lead-generation-agencies) · [Emailing Industry Updates](https://www.go4database.com/blog/emailing-industry-updates) · [Industries](https://www.go4database.com/blog/industries) · [Startup Business](https://www.go4database.com/blog/startup-business) · [Write for Us](https://www.go4database.com/blog/write-for-us)
+
+## Company
+
+- [About](https://www.go4database.com/about): Company background — founded 2012, 14+ years in the business/consumer contact-list industry, "Active–Specific–Effortless" approach
+- [Case Studies](https://www.go4database.com/case-study): Customer success stories, including Marriott International, Hilton, Cummins Inc., XPO Logistics, NovaPharm, and others
+- [Testimonials](https://www.go4database.com/our-testimonial): Customer reviews and ratings
+- [Careers](https://www.go4database.com/career): Open roles across sales, marketing, tech/AI, business operations, finance, legal, and people management
+- [Working at Go4Database](https://www.go4database.com/career/working-at-go4database): Who we are, how we work and the teams
+- [FAQ](https://www.go4database.com/faq): Common questions about account setup, password resets, and list content
+- [Contact](https://www.go4database.com/contact): Sales and support contact form
+- [Author Page](https://www.go4database.com/author): Blog author profiles
+
+## Legal & Compliance
+
+- [Privacy Policy](https://www.go4database.com/privacy-policy)
+- [Terms of Services](https://www.go4database.com/terms-of-services)
+- [Cookies Policy](https://www.go4database.com/cookies-policy)
+- [GDPR - CCPA Compliance](https://www.go4database.com/gdpr-ccpa)
+- [ISO & SOC2](https://www.go4database.com/iso)
+- [Vendor Code of Conduct](https://www.go4database.com/vendor-code-of-conduct)
+
+## Optional
+
+- [Sitemap Index](https://www.go4database.com/sitemap.xml): Master sitemap linking pages, B2B, B2C, blog, programmatic list, case study, and career sitemaps
+- [X / Twitter](https://x.com/go4database)
+- [Facebook](https://www.facebook.com/Go4Database/)
+- [Instagram](https://www.instagram.com/go4database/)
+- [LinkedIn](https://www.linkedin.com/company/go4database/)

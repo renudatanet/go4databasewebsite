@@ -9,7 +9,7 @@
     @if($blogauthor->meta_tags!='')
         {{$blogauthor->meta_tags}}
     @else
-        Category: {{' '.$author_name}}
+        {{ $author_name }}, author at Go4Database
     @endif
 @endsection 
 @section('page-meta-data')
@@ -18,6 +18,8 @@
     <meta name="tags" content="{{$blogauthor->meta_tags}}">
     {!! render_og_meta_image_by_attachment_id(get_static_option('author_page_'.$user_select_lang_slug.'_meta_image')) !!}
 @endsection
+{{-- In the head: printed here, before @section('content'), it came before <!DOCTYPE html>. --}}
+@push('styles')
 <style>
   
     .hero {
@@ -168,12 +170,15 @@
     padding: 60px 80px;
 }
 
-.section h1 {
+.section h1,
+.section h2.g4a-title {
     text-align: center;
     font-size: 42px;
+    line-height: 1.0833333333;
     margin-bottom: 10px;
 }
-.team-section h1 {
+.team-section h1,
+.team-section h2.g4a-title {
     margin-bottom: 50px;
 }
 .underline {
@@ -378,6 +383,7 @@ span i {
     background-color: #f2f2f2;
 }
 </style>
+@endpush
 
 @section('page-meta-data')
     <meta name="description" content="{{$blogauthor->meta_description}}">
@@ -450,7 +456,7 @@ span i {
 </section>
 
 <section class="section">
-    <h1>Recent Articles From {{ $blogauthor->name}} </h1>
+    <h2 class="g4a-title">Recent Articles From {{ $blogauthor->name}} </h2>
     <div class="underline"></div>
     <div id="blog-content">
     <div class="cards">
@@ -519,7 +525,7 @@ span i {
 </section>
 <section class="section bg-grey">
     <div class="team-section">
-    <h1>Explore Our Other Authors</h1>
+    <h2 class="g4a-title">Explore Our Other Authors</h2>
 </div>
     <div class="grid">
 @foreach($all_author as $data)

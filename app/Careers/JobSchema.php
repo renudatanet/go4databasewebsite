@@ -33,7 +33,7 @@ final class JobSchema
                 '@id' => $url . '#page',
                 'url' => $url,
                 'name' => $category ? $category->title : $pageName,
-                'isPartOf' => ['@id' => url('/') . '#website'],
+                'isPartOf' => ['@id' => url('/') . '/#website'],
                 'breadcrumb' => ['@id' => $url . '#breadcrumb'],
                 'mainEntity' => [
                     '@type' => 'ItemList',
@@ -62,7 +62,7 @@ final class JobSchema
                 'url' => $url,
                 'name' => $title,
                 'description' => $description,
-                'isPartOf' => ['@id' => url('/') . '#website'],
+                'isPartOf' => ['@id' => url('/') . '/#website'],
                 'breadcrumb' => ['@id' => $url . '#breadcrumb'],
                 'about' => array_filter([
                     '@type' => 'Organization',

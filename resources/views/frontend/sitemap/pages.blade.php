@@ -14,21 +14,8 @@
      * lastmod is optional in the sitemap spec, so every entry below prints it
      * only when a genuine date exists and leaves the element out otherwise.
      */
-    $about_raw = get_static_option('about_page_updated_at');
-    try {
-        $about_date = !empty($about_raw) ? \Carbon\Carbon::parse($about_raw) : null;
-    } catch (\Throwable $e) {
-        // A malformed stored value must not take the whole sitemap down.
-        $about_date = null;
-    }
-
-    $page_dates = [
-        'pricing' => optional(\App\PricePlan::latest('updated_at')->first())->updated_at,
-        'about'   => $about_date,
-        'contact' => optional(\App\ContactInfoItem::latest('updated_at')->first())->updated_at,
-        'faq'     => optional(\App\Faq::latest('updated_at')->first())->updated_at,
-        'author'  => optional(\App\Author::latest('updated_at')->first())->updated_at,
-    ];
+    // App\Sitemaps\PageDates also gives the sitemap index its date.
+    $page_dates = (new \App\Sitemaps\PageDates())->fixed();
 @endphp
 
     {{-- Homepage.
@@ -105,11 +92,10 @@
 
     {{-- The lists index (/list). The list pages themselves are in the
          industry sitemaps. Its date is when a list it shows last changed. --}}
-@php $lists_date = (new \App\Sitemaps\ListSitemap())->lastModified(); @endphp
     <url>
         <loc>{{ url('/' . (get_static_option('list_page_slug') ?: 'list')) }}</loc>
-@if($lists_date)
-        <lastmod>{{ $lists_date }}</lastmod>
+@if($page_dates['list'])
+        <lastmod>{{ $page_dates['list']->toAtomString() }}</lastmod>
 @endif
         <priority>0.80</priority>
     </url>

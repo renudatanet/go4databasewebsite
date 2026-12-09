@@ -96,7 +96,7 @@
       </aside>
       @endif
 
-      <div class="fq-main">
+      <div class="fq-main" itemscope itemtype="https://schema.org/FAQPage">{{-- the questions below are its mainEntity --}}
         @forelse($fq_groups as $g)
           <section class="fq-group" id="fq-{{ $g['key'] }}">
             <header class="fq-group-head">

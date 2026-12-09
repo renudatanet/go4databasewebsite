@@ -19,6 +19,11 @@
     // its own can produce a duplicate.
     $canonical = preg_replace('#/index\.php(?=/|$)#i', '', url()->current());
     $canonical = $canonical ?: url('/'); // removes query string automatically
+    // Slugs match regardless of case, so /blog/Healthcare, /blog/healthcare and
+    // /blog/HealthCare all answer; each names the category's stored slug.
+    if (isset($blogcat) && $blogcat instanceof \App\BlogCategory && !empty($blogcat->slug)) {
+        $canonical = url((get_static_option('blog_page_slug') ?: 'blog') . '/' . $blogcat->slug);
+    }
 @endphp
 
 {{-- Canonical (always clean) --}}
@@ -118,7 +123,11 @@
         <link rel="stylesheet" href="{{asset('assets/frontend/css/rtl.css')}}">
         <link rel="stylesheet" href="{{asset('assets/frontend/css/new_rtl.css')}}">
     @endif
+    {{-- og-meta's output passes through App\Seo\HeadTags, which adds only what
+         it left out: social-card tags and, on pages with none, structured data. --}}
+    @php ob_start(); @endphp
     @include('frontend.partials.og-meta')
+    {!! \App\Seo\HeadTags::complete(ob_get_clean(), optional(request()->route())->getName(), get_defined_vars(), $canonical, $user_select_lang_slug ?? 'en_US') !!}
     <script src="{{asset('assets/frontend/js/jquery-3.4.1.min.js')}}" defer></script>
     <script src="{{asset('assets/frontend/js/jquery-migrate-3.1.0.min.js')}}" defer></script>
 

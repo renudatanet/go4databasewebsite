@@ -349,7 +349,7 @@
   },{
     "@type": "ListItem", 
     "position": 2, 
-    "name": "Blog",
+    "name": "About",
     "item": "{{ url(Request::path()) }}"  
   }]
 }
@@ -371,7 +371,7 @@
   },{
     "@type": "ListItem", 
     "position": 2, 
-    "name": "Blog",
+    "name": "Testimonial",
     "item": "{{ url(Request::path()) }}"  
   }]
 }
@@ -393,7 +393,7 @@
   },{
     "@type": "ListItem", 
     "position": 2, 
-    "name": "Blog",
+    "name": "Pricing",
     "item": "{{ url(Request::path()) }}"  
   }]
 }
@@ -415,7 +415,7 @@
   },{
     "@type": "ListItem", 
     "position": 2, 
-    "name": "Blog",
+    "name": "Contact",
     "item": "{{ url(Request::path()) }}"  
   }]
 }
@@ -434,19 +434,19 @@
 
     {
       "@type": "Organization",
-      "@id": "{{ url('/') }}#organization",
+      "@id": "{{ url('/') }}/#organization",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "logo": {
         "@type": "ImageObject",
-        "@id": "{{ url('/') }}#logo",
+        "@id": "{{ url('/') }}/#logo",
         "url": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "contentUrl": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "width": 300,
         "height": 300,
         "caption": "Go4Database"
       },
-      "image": { "@id": "{{ url('/') }}#logo" },
+      "image": { "@id": "{{ url('/') }}/#logo" },
      
       "contactPoint": {
         "@type": "ContactPoint",
@@ -467,11 +467,11 @@
 
     {
       "@type": "WebSite",
-      "@id": "{{ url('/') }}#website",
+      "@id": "{{ url('/') }}/#website",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "publisher": {
-        "@id": "{{ url('/') }}#organization"
+        "@id": "{{ url('/') }}/#organization"
       }
     },
     {
@@ -501,19 +501,19 @@
   
   {
      "@type": "Organization",
-      "@id": "{{ url('/') }}#organization",
+      "@id": "{{ url('/') }}/#organization",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "logo": {
         "@type": "ImageObject",
-        "@id": "{{ url('/') }}#logo",
+        "@id": "{{ url('/') }}/#logo",
         "url": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "contentUrl": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "width": 300,
         "height": 300,
         "caption": "Go4Database"
       },
-      "image": { "@id": "{{ url('/') }}#logo" },
+      "image": { "@id": "{{ url('/') }}/#logo" },
      
       "contactPoint": {
         "@type": "ContactPoint",
@@ -534,11 +534,11 @@
 
     {
       "@type": "WebSite",
-      "@id": "{{ url('/') }}#website",
+      "@id": "{{ url('/') }}/#website",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "publisher": {
-        "@id": "{{ url('/') }}#organization"
+        "@id": "{{ url('/') }}/#organization"
       }
     },
     {
@@ -591,19 +591,19 @@
               $ld_graph = [
                   [
                       '@type' => 'Organization',
-                      '@id' => $ld_site . '#organization',
+                      '@id' => $ld_site . '/#organization',
                       'name' => 'Go4Database',
                       'url' => $ld_site,
                       'logo' => [
                           '@type' => 'ImageObject',
-                          '@id' => $ld_site . '#logo',
+                          '@id' => $ld_site . '/#logo',
                           'url' => $ld_site . '/assets/uploads/media-uploader/go4database-logo1751528079.png',
                           'contentUrl' => $ld_site . '/assets/uploads/media-uploader/go4database-logo1751528079.png',
                           'width' => 300,
                           'height' => 300,
                           'caption' => 'Go4Database',
                       ],
-                      'image' => ['@id' => $ld_site . '#logo'],
+                      'image' => ['@id' => $ld_site . '/#logo'],
                       'contactPoint' => [
                           '@type' => 'ContactPoint',
                           'telephone' => '+1 786 785 2141',
@@ -622,10 +622,10 @@
                   ],
                   [
                       '@type' => 'WebSite',
-                      '@id' => $ld_site . '#website',
+                      '@id' => $ld_site . '/#website',
                       'name' => 'Go4Database',
                       'url' => $ld_site,
-                      'publisher' => ['@id' => $ld_site . '#organization'],
+                      'publisher' => ['@id' => $ld_site . '/#organization'],
                   ],
                   [
                       '@type' => 'BreadcrumbList',
@@ -647,7 +647,7 @@
                           'name' => $ld_author->name ?? $blog_post->author,
                           'url' => (!empty($ld_author) && !empty($ld_author->slug)) ? route('frontend.author.single', $ld_author->slug) : null,
                       ]),
-                      'publisher' => ['@id' => $ld_site . '#organization'],
+                      'publisher' => ['@id' => $ld_site . '/#organization'],
                       'datePublished' => $ld_published ? \Carbon\Carbon::parse($ld_published)->toIso8601String() : null,
                       // The Blog model casts its dates to strings, so parse rather than call methods on them.
                       'dateModified' => $blog_post->updated_at ? \Carbon\Carbon::parse($blog_post->updated_at)->toIso8601String() : null,
@@ -688,19 +688,19 @@
 
     {
       "@type": "Organization",
-      "@id": "{{ url('/') }}#organization",
+      "@id": "{{ url('/') }}/#organization",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "logo": {
         "@type": "ImageObject",
-        "@id": "{{ url('/') }}#logo",
+        "@id": "{{ url('/') }}/#logo",
         "url": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "contentUrl": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "width": 300,
         "height": 300,
         "caption": "Go4Database"
       },
-      "image": { "@id": "{{ url('/') }}#logo" },
+      "image": { "@id": "{{ url('/') }}/#logo" },
      
       "contactPoint": {
         "@type": "ContactPoint",
@@ -720,11 +720,11 @@
     },
     {
       "@type": "WebSite",
-      "@id": "{{ url('/') }}#website",
+      "@id": "{{ url('/') }}/#website",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "publisher": {
-        "@id": "{{ url('/') }}#organization"
+        "@id": "{{ url('/') }}/#organization"
       }
     }
   ]
@@ -758,19 +758,19 @@
 
     {
        "@type": "Organization",
-      "@id": "{{ url('/') }}#organization",
+      "@id": "{{ url('/') }}/#organization",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "logo": {
         "@type": "ImageObject",
-        "@id": "{{ url('/') }}#logo",
+        "@id": "{{ url('/') }}/#logo",
         "url": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "contentUrl": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "width": 300,
         "height": 300,
         "caption": "Go4Database"
       },
-      "image": { "@id": "{{ url('/') }}#logo" },
+      "image": { "@id": "{{ url('/') }}/#logo" },
      
       "contactPoint": {
         "@type": "ContactPoint",
@@ -790,11 +790,11 @@
     },
     {
       "@type": "WebSite",
-      "@id": "{{ url('/') }}#website",
+      "@id": "{{ url('/') }}/#website",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "publisher": {
-        "@id": "{{ url('/') }}#organization"
+        "@id": "{{ url('/') }}/#organization"
       }
     },
     {
@@ -986,19 +986,19 @@
 
     {
       "@type": "Organization",
-      "@id": "{{ url('/') }}#organization",
+      "@id": "{{ url('/') }}/#organization",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "logo": {
         "@type": "ImageObject",
-        "@id": "{{ url('/') }}#logo",
+        "@id": "{{ url('/') }}/#logo",
         "url": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "contentUrl": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "width": 300,
         "height": 300,
         "caption": "Go4Database"
       },
-      "image": { "@id": "{{ url('/') }}#logo" },
+      "image": { "@id": "{{ url('/') }}/#logo" },
      
       "contactPoint": {
         "@type": "ContactPoint",
@@ -1019,11 +1019,11 @@
 
     {
       "@type": "WebSite",
-      "@id": "{{ url('/') }}#website",
+      "@id": "{{ url('/') }}/#website",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "publisher": {
-        "@id": "{{ url('/') }}#organization"
+        "@id": "{{ url('/') }}/#organization"
       }
     },
     {
@@ -1055,19 +1055,19 @@
 
     {
        "@type": "Organization",
-      "@id": "{{ url('/') }}#organization",
+      "@id": "{{ url('/') }}/#organization",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "logo": {
         "@type": "ImageObject",
-        "@id": "{{ url('/') }}#logo",
+        "@id": "{{ url('/') }}/#logo",
         "url": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "contentUrl": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "width": 300,
         "height": 300,
         "caption": "Go4Database"
       },
-      "image": { "@id": "{{ url('/') }}#logo" },
+      "image": { "@id": "{{ url('/') }}/#logo" },
      
       "contactPoint": {
         "@type": "ContactPoint",
@@ -1088,11 +1088,11 @@
 
     {
       "@type": "WebSite",
-      "@id": "{{ url('/') }}#website",
+      "@id": "{{ url('/') }}/#website",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "publisher": {
-        "@id": "{{ url('/') }}#organization"
+        "@id": "{{ url('/') }}/#organization"
       }
     },
     {
@@ -1290,19 +1290,19 @@
 
     {
        "@type": "Organization",
-      "@id": "{{ url('/') }}#organization",
+      "@id": "{{ url('/') }}/#organization",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "logo": {
         "@type": "ImageObject",
-        "@id": "{{ url('/') }}#logo",
+        "@id": "{{ url('/') }}/#logo",
         "url": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "contentUrl": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "width": 300,
         "height": 300,
         "caption": "Go4Database"
       },
-      "image": { "@id": "{{ url('/') }}#logo" },
+      "image": { "@id": "{{ url('/') }}/#logo" },
      
       "contactPoint": {
         "@type": "ContactPoint",
@@ -1323,11 +1323,11 @@
 
     {
       "@type": "WebSite",
-      "@id": "{{ url('/') }}#website",
+      "@id": "{{ url('/') }}/#website",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "publisher": {
-        "@id": "{{ url('/') }}#organization"
+        "@id": "{{ url('/') }}/#organization"
       }
     },
     {
@@ -1358,19 +1358,19 @@
 
     {
        "@type": "Organization",
-      "@id": "{{ url('/') }}#organization",
+      "@id": "{{ url('/') }}/#organization",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "logo": {
         "@type": "ImageObject",
-        "@id": "{{ url('/') }}#logo",
+        "@id": "{{ url('/') }}/#logo",
         "url": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "contentUrl": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "width": 300,
         "height": 300,
         "caption": "Go4Database"
       },
-      "image": { "@id": "{{ url('/') }}#logo" },
+      "image": { "@id": "{{ url('/') }}/#logo" },
      
       "contactPoint": {
         "@type": "ContactPoint",
@@ -1391,11 +1391,11 @@
 
     {
       "@type": "WebSite",
-      "@id": "{{ url('/') }}#website",
+      "@id": "{{ url('/') }}/#website",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "publisher": {
-        "@id": "{{ url('/') }}#organization"
+        "@id": "{{ url('/') }}/#organization"
       }
     },
     {
@@ -1430,134 +1430,60 @@
           } 
       </script>
      @elseif(isset($service_item) && !empty($service_item))
-     
- <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-
-    {
-       "@type": "Organization",
-      "@id": "{{ url('/') }}#organization",
-      "name": "Go4Database",
-      "url": "{{ url('/') }}",
-      "logo": {
-        "@type": "ImageObject",
-        "@id": "{{ url('/') }}#logo",
-        "url": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
-        "contentUrl": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
-        "width": 300,
-        "height": 300,
-        "caption": "Go4Database"
-      },
-      "image": { "@id": "{{ url('/') }}#logo" },
-     
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+1 786 785 2141",
-        "contactType": "customer service",
-        "areaServed": "US",
-        "availableLanguage": "en"
-      },
-      "sameAs": [
-        "https://www.facebook.com/Go4Database",
-        "https://twitter.com/go4database",
-        "https://www.instagram.com/go4database/",
-        "https://www.youtube.com/@Go4Database",
-        "https://www.linkedin.com/company/go4database/",
-        "https://in.pinterest.com/go4database/"
-      ]
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "{{ url('/') }}#website",
-      "name": "Go4Database",
-      "url": "{{ url('/') }}",
-      "publisher": {
-        "@id": "{{ url('/') }}#organization"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "{{ url('/') }}/b2b/dentists-mailing-list#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "item": {
-            "@type": "WebPage",
-            "@id": "{{ url('/') }}",
-            "url": "{{ url('/') }}",
-            "name": "Home"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "item": {
-            "@type": "WebPage",
-            "@id": "{{ url('b2c') }}",
-            "url": "{{ url('b2c') }}",
-            "name": "B2C"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "item": {
-            "@type": "WebPage",
-            "@id": "{{ url()->current() }}",
-            "url": "{{ url()->current() }}",
-            "name": "{{ $service_item->title }}"
-          }
-        }
-      ]
-    },
-    {
-    "@type": "Product",
-    "name": "{{ $service_item->title }}",
-    "image": "{{ get_attachment_image_by_id($service_item->image,'full',true)['img_url'] ?? '' }}",
-    "description": "{{ \Illuminate\Support\Str::limit(strip_tags($service_item->description),150) }}",
-   "brand": { "@id": "https://www.go4database.com#organization" },
-    "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.7",
-        "reviewCount": "39"
-      }
-  }
-]
-}
-</script>
-     
-@if(!empty($service_item->faqs))
-<script type="application/ld+json">
-{!! json_encode([
-    "@context" => "https://schema.org",
-    "@type" => "FAQPage",
-    "mainEntity" => collect($service_item->faqs)->map(function ($faq) {
-        return [
-            "@type" => "Question",
-            "name" => $faq['question'],
-            "acceptedAnswer" => [
-                "@type" => "Answer",
-                "text" => strip_tags($faq['answer'])
-            ]
-        ];
-    })->values()
-], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) !!}
-</script>
-@endif
-
-<script type="application/ld+json">
-         {         
-            "@context": "https://schema.org/",         
-            "@type": "WebPage",         
-            "@id": "#WebPage",         
-            "url": "{{ url()->current() }}",          
-            "name": "{{ $service_item->title }}"
-          } 
-      </script>
+        {{-- Built as an array and encoded, so a title or description holding
+             quotes or line breaks can't break the JSON (one b2c page's block
+             didn't parse). It used to carry a fixed 4.7 / 39 reviews rating
+             that the page never showed, which Google's review rules forbid,
+             and a breadcrumb id copied from a dentists list page. --}}
+        @php
+            $b2c_site = rtrim(url('/'), '/');
+            $b2c_url = url()->current();
+            $b2c_text = trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags((string) $service_item->description), ENT_QUOTES)));
+            $b2c_image = get_attachment_image_by_id($service_item->image, 'full', true)['img_url'] ?? '';
+            $b2c_graph = [
+                \App\Seo\Organization::node(),
+                \App\Seo\Organization::website(),
+                [
+                    '@type' => 'WebPage',
+                    '@id' => $b2c_url . '#webpage',
+                    'url' => $b2c_url,
+                    'name' => $service_item->title,
+                    'isPartOf' => ['@id' => \App\Seo\Organization::websiteId()],
+                    'breadcrumb' => ['@id' => $b2c_url . '#breadcrumb'],
+                ],
+                [
+                    '@type' => 'BreadcrumbList',
+                    '@id' => $b2c_url . '#breadcrumb',
+                    'itemListElement' => [
+                        ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => $b2c_site],
+                        ['@type' => 'ListItem', 'position' => 2, 'name' => 'B2C', 'item' => url('b2c')],
+                        ['@type' => 'ListItem', 'position' => 3, 'name' => $service_item->title, 'item' => $b2c_url],
+                    ],
+                ],
+                array_filter([
+                    '@type' => 'Service',
+                    '@id' => $b2c_url . '#service',
+                    'name' => $service_item->title,
+                    'description' => $b2c_text !== '' ? \Illuminate\Support\Str::limit($b2c_text, 300) : null,
+                    'image' => $b2c_image ?: null,
+                    'provider' => ['@id' => \App\Seo\Organization::id()],
+                    'url' => $b2c_url,
+                ]),
+            ];
+            $b2c_faqs = collect($service_item->faqs ?? [])->filter(function ($faq) {
+                return is_array($faq) && !empty($faq['question']) && !empty($faq['answer']);
+            });
+            if ($b2c_faqs->count()) {
+                $b2c_graph[] = [
+                    '@type' => 'FAQPage',
+                    '@id' => $b2c_url . '#faq',
+                    'mainEntity' => $b2c_faqs->map(function ($faq) {
+                        return ['@type' => 'Question', 'name' => $faq['question'], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => strip_tags($faq['answer'])]];
+                    })->values()->all(),
+                ];
+            }
+        @endphp
+        <script type="application/ld+json">{!! json_encode(['@context' => 'https://schema.org', '@graph' => $b2c_graph], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP) !!}</script>
       @endif
 
 
@@ -1570,19 +1496,19 @@
   "@graph": [
    {
        "@type": "Organization",
-      "@id": "{{ url('/') }}#organization",
+      "@id": "{{ url('/') }}/#organization",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "logo": {
         "@type": "ImageObject",
-        "@id": "{{ url('/') }}#logo",
+        "@id": "{{ url('/') }}/#logo",
         "url": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "contentUrl": "{{ url('/') }}/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "width": 300,
         "height": 300,
         "caption": "Go4Database"
       },
-      "image": { "@id": "{{ url('/') }}#logo" },
+      "image": { "@id": "{{ url('/') }}/#logo" },
      
       "contactPoint": {
         "@type": "ContactPoint",
@@ -1602,11 +1528,11 @@
    },
    {
       "@type": "WebSite",
-      "@id": "{{ url('/') }}#website",
+      "@id": "{{ url('/') }}/#website",
       "name": "Go4Database",
       "url": "{{ url('/') }}",
       "publisher": {
-        "@id": "{{ url('/') }}#organization"
+        "@id": "{{ url('/') }}/#organization"
       }
     },
     {
@@ -1790,19 +1716,19 @@
 
     {
       "@type": "Organization",
-      "@id": "https://www.go4database.com#organization",
+      "@id": "https://www.go4database.com/#organization",
       "name": "Go4Database",
       "url": "https://www.go4database.com",
       "logo": {
         "@type": "ImageObject",
-        "@id": "https://www.go4database.com#logo",
+        "@id": "https://www.go4database.com/#logo",
         "url": "https://www.go4database.com/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "contentUrl": "https://www.go4database.com/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "width": 300,
         "height": 300,
         "caption": "Go4Database"
       },
-      "image": { "@id": "https://www.go4database.com#logo" },
+      "image": { "@id": "https://www.go4database.com/#logo" },
      
       "contactPoint": {
         "@type": "ContactPoint",
@@ -1850,19 +1776,19 @@
 
     {
       "@type": "Organization",
-      "@id": "https://www.go4database.com#organization",
+      "@id": "https://www.go4database.com/#organization",
       "name": "Go4Database",
       "url": "https://www.go4database.com",
       "logo": {
         "@type": "ImageObject",
-        "@id": "https://www.go4database.com#logo",
+        "@id": "https://www.go4database.com/#logo",
         "url": "https://www.go4database.com/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "contentUrl": "https://www.go4database.com/assets/uploads/media-uploader/go4database-logo1751528079.png",
         "width": 300,
         "height": 300,
         "caption": "Go4Database"
       },
-      "image": { "@id": "https://www.go4database.com#logo" },
+      "image": { "@id": "https://www.go4database.com/#logo" },
      
       "contactPoint": {
         "@type": "ContactPoint",
