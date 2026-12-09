@@ -506,6 +506,9 @@ two-level 2026-11-19 at the user's request ("no third layer"):
 - b2c pages: Service, not Product, and no more invented aggregateRating.
 - Custom pages: a body `<h1>` becomes `<h2 class="h1">` when the breadcrumb
   (which holds the page's H1) is shown (`App\Seo\Headings`).
+  When the breadcrumb is switched off (it is only hidden with `d-none`) and
+  the content has its own `<h1>`, the breadcrumb's title is a `<p>` instead
+  (`partials/breadcrumb.blade.php`), so the page keeps one H1.
 - Blog posts drop empty headings and a "URL Slug: …" note at render.
 - `pages_sitemap.xml`'s date in the index is the newest of its pages
   (`App\Sitemaps\PageDates`, also used by the pages sitemap itself).
