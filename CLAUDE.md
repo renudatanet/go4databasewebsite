@@ -723,6 +723,33 @@ layout, data flow, settings keys, operations and the app's message spec.
 - Tests: `vendor/bin/phpunit tests/Unit/Tracking` and
   `vendor/bin/phpunit --testsuite Feature --filter Tracking`.
 
+## AEO Monitor (Admin → AEO Monitor)
+
+Built 2026-12-10 at the user's request ("in the backend make an AEO and GEO
+tracker … a section: fix this error, why we have to fix it, how"). A
+self-contained module in `app/AeoMonitor/` like Tracking (own provider,
+config, routes, migrations, views, tests). **Read `app/AeoMonitor/README.md`
+before changing it.**
+- Admin only, no public URL; permission "AEO Monitor" (`aeo_monitor`).
+  Screens: Overview (score, critical count, changes, AI mention rate),
+  Problems (each with what / why / how / where, mute with a reason),
+  Changes, Fixes made (undo), AI answers, Questions, Signals, Settings.
+- `aeo:check` daily 06:10 reads the live pages like a crawler and runs the
+  checks in `Checks/`; critical problems count at once, the rest after two
+  runs in a row. "Fix it here" exists only for meta titles/descriptions held
+  in the DB (Page Manage options, `pages`, `blogs`), with undo; it never edits
+  code. Add a check: a class + `AeoMonitorServiceProvider::CHECKS` + a fault in
+  `tests/Feature/AeoMonitor/ChecksTest`.
+- AI answers (`aeo:answers`, OpenAI / Perplexity / Gemini / Anthropic with web
+  search, Claude Opus as fact judge) are off until switched on with a key;
+  a monthly budget stops a round before it is passed. Only the questions
+  (and, to the judge, the confirmed public facts) leave the server.
+- Signals (`aeo:signals`): AI crawler hits from the access log, AI-referred
+  GA4 sessions, Search Console clicks; each optional.
+- Company facts, provable claims and competitors are Settings, not code: the
+  checks compare the site and the answers with them.
+- Tests: `vendor/bin/phpunit tests/Feature/AeoMonitor tests/Unit/AeoMonitor`.
+
 ## Chat widget
 
 The conversation system itself runs on a **separate server owned by the user**

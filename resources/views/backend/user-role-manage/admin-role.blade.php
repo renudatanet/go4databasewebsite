@@ -16,6 +16,7 @@
         "Quote Manage",
         "Newsletter Manage",
         "Tracking",
+        "AEO Monitor",
         "Package Orders Manage",
         "All Payment Logs",
         "Pages Manage",

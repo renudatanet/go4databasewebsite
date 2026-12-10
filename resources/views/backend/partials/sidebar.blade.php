@@ -41,6 +41,22 @@
                         </ul>
                     </li>
                     @endif
+                    @if(check_page_permission_by_string('AEO Monitor'))
+                    <li class="main_dropdown @if(request()->is('admin-home/aeo-monitor*')) active @endif">
+                        <a href="javascript:void(0)" aria-expanded="true"><i class="ti-pulse"></i>
+                            <span>{{__('AEO Monitor')}}</span></a>
+                        <ul class="collapse">
+                            <li class="{{active_menu('admin-home/aeo-monitor')}}"><a href="{{route('admin.aeo.overview')}}">{{__('Overview')}}</a></li>
+                            <li class="@if(request()->is('admin-home/aeo-monitor/issues*')) active @endif"><a href="{{route('admin.aeo.issues')}}">{{__('Problems')}}</a></li>
+                            <li class="{{active_menu('admin-home/aeo-monitor/changes')}}"><a href="{{route('admin.aeo.changes')}}">{{__('Changes')}}</a></li>
+                            <li class="{{active_menu('admin-home/aeo-monitor/fixes')}}"><a href="{{route('admin.aeo.fixes')}}">{{__('Fixes Made')}}</a></li>
+                            <li class="@if(request()->is('admin-home/aeo-monitor/answers*')) active @endif"><a href="{{route('admin.aeo.answers')}}">{{__('AI Answers')}}</a></li>
+                            <li class="{{active_menu('admin-home/aeo-monitor/questions')}}"><a href="{{route('admin.aeo.questions')}}">{{__('Questions')}}</a></li>
+                            <li class="{{active_menu('admin-home/aeo-monitor/signals')}}"><a href="{{route('admin.aeo.signals')}}">{{__('Signals')}}</a></li>
+                            <li class="{{active_menu('admin-home/aeo-monitor/settings')}}"><a href="{{route('admin.aeo.settings')}}">{{__('Settings')}}</a></li>
+                        </ul>
+                    </li>
+                    @endif
                     @if(check_page_permission('admin_manage'))
                     <li
                         class="main_dropdown
