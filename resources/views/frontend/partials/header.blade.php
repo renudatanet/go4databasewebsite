@@ -67,6 +67,7 @@
         );
     @endphp
     {!! $ga_snippet !!}
+    @include('frontend.partials.analytics-engaged')
 @endif
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">

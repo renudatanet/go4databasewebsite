@@ -260,6 +260,10 @@ Second round (PageSpeed then said 78, TBT 240ms):
   snippet; the inline dataLayer/config part still runs at once, so gtag()
   calls queue. Visits that leave before `load` aren't counted. A snippet of
   another shape is printed unchanged.
+- `partials/analytics-engaged` (2026-12-14) sends GA one `engaged_10s` event
+  once the page has been visible and focused 10s, because GA otherwise learns
+  a one-page visit was engaged only from the message sent on leaving, which
+  phones lose (GA said 91.7% bounce, Admin > Tracking 57%). Not a key event.
 - No transitions until `load` (`#g4-still` in the header): style.css's
   `transition: all` animated every deferred stylesheet's arrival.
 - The chat widget restores its transcript and arms the teaser after `load`
