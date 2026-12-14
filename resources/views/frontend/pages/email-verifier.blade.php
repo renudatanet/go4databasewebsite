@@ -192,8 +192,10 @@
             </div>
             <p class="ev-quote-tx">{{ \Illuminate\Support\Str::limit(strip_tags($item->description), 180) }}</p>
             <div class="ev-who">
-              @if(!empty($item->image))
-                <img class="ev-avatar" src="{{asset('assets/uploads/'.$item->image)}}" alt="{{$item->name}}">
+              {{-- image is a media library id --}}
+              @php $ev_photo = get_attachment_image_url($item->image, 'thumb'); @endphp
+              @if($ev_photo !== '')
+                <img class="ev-avatar" src="{{ $ev_photo }}" alt="{{$item->name}}" loading="lazy">
               @else
                 <div class="ev-avatar"></div>
               @endif

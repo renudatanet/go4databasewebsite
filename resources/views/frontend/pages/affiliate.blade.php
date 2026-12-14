@@ -20,7 +20,6 @@
 @section('page-meta-data')
     <meta name="description" content="{{ $af['meta_description'] }}">
     <meta name="keywords" content="{{ $af['meta_keywords'] }}">
-    <link rel="canonical" href="{{ route('frontend.affiliate') }}">
 @endsection
 @push('styles')
   <link rel="preconnect" href="https://fonts.googleapis.com">

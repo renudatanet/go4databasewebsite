@@ -333,9 +333,11 @@ the index's first page a lead story beside a "Most read" list, then a grid.
   on. It is a real `<a href="?page=N" rel="next">` (search keeps `search=`),
   which the script turns into fetching that page and appending its
   `.g4b-grid` in place, so the address stays `/blog`; crawlers and no-script
-  visitors follow the link. `?page=N` pages are already `noindex, follow`
-  with a clean canonical through `partials/header.blade.php`, which does
-  that for every URL with a query string. The old AJAX
+  visitors follow the link. `?page=N` pages (2+, with
+  posts on them and no other parameter) are indexable and name themselves as
+  canonical (`App\Seo\PagedListing`, 2026-12-14; also /career and authors);
+  `partials/header.blade.php` keeps every other URL with a query string
+  `noindex, follow` with a clean canonical. The old AJAX
   `javascript:void(0)` pagination is gone.
 - Search lives at `/blog/search?s=…` (2026-11-25, Saleshandy-style, from a
   QC sheet); the old `/blog-search?search=…` is a 301 to it

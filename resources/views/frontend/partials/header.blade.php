@@ -24,13 +24,18 @@
     if (isset($blogcat) && $blogcat instanceof \App\BlogCategory && !empty($blogcat->slug)) {
         $canonical = url((get_static_option('blog_page_slug') ?: 'blog') . '/' . $blogcat->slug);
     }
+    // Page 2 and later of a listing is a page of its own (App\Seo\PagedListing).
+    $paged_number = \App\Seo\PagedListing::number(request(), get_defined_vars());
+    if ($paged_number > 1) {
+        $canonical .= '?page=' . $paged_number;
+    }
 @endphp
 
 {{-- Canonical (always clean) --}}
 <link rel="canonical" href="{{ $canonical }}" />
 
-{{-- Noindex ANY URL that has query parameters --}}
-@if(request()->getQueryString())
+{{-- Noindex ANY URL that has query parameters, except a listing's own page 2, 3, ... --}}
+@if(request()->getQueryString() && $paged_number < 2)
     <meta name="robots" content="noindex, follow">
 @endif
 
@@ -127,7 +132,7 @@
          it left out: social-card tags and, on pages with none, structured data. --}}
     @php ob_start(); @endphp
     @include('frontend.partials.og-meta')
-    {!! \App\Seo\HeadTags::complete(ob_get_clean(), optional(request()->route())->getName(), get_defined_vars(), $canonical, $user_select_lang_slug ?? 'en_US') !!}
+    {!! \App\Seo\HeadTags::complete(\App\Seo\PagedListing::head(ob_get_clean(), $paged_number, $canonical), optional(request()->route())->getName(), get_defined_vars(), $canonical, $user_select_lang_slug ?? 'en_US') !!}
     <script src="{{asset('assets/frontend/js/jquery-3.4.1.min.js')}}" defer></script>
     <script src="{{asset('assets/frontend/js/jquery-migrate-3.1.0.min.js')}}" defer></script>
 

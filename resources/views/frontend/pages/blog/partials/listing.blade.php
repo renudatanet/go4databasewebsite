@@ -216,7 +216,7 @@
                      script adds the next batch here without leaving the page
                      or changing the address; as a plain link it still lets
                      search engines (and anyone without script) reach every
-                     post. Those ?page=N pages are marked noindex. --}}
+                     post. Each ?page=N names itself as canonical (App\Seo\PagedListing). --}}
                 @if($all_blogs->hasMorePages())
                     @php $left = $all_blogs->total() - $all_blogs->lastItem(); @endphp
                     <div class="g4b-more">

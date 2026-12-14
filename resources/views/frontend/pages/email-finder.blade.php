@@ -13,7 +13,6 @@
 @section('page-meta-data')
     <meta name="description" content="{{ $ef['meta_description'] }}">
     <meta name="keywords" content="{{ $ef['meta_keywords'] }}">
-    <link rel="canonical" href="{{ route('frontend.email.finder') }}">
 @endsection
 @push('styles')
   <link rel="preconnect" href="https://fonts.googleapis.com">

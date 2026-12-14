@@ -40,7 +40,17 @@ class HeadTagsTest extends TestCase
         $this->assertStringContainsString('<meta property="og:title" content="Contact Us - Go4Database">', $out);
         $this->assertStringContainsString('<meta property="og:description" content="Talk to &quot;us&quot;">', $out);
         $this->assertStringContainsString('<meta property="og:url" content="https://example.test/contact">', $out);
-        $this->assertStringContainsString('<meta name="twitter:card" content="summary">', $out);
+        $this->assertStringContainsString('<meta name="twitter:card" content="summary_large_image">', $out);
+    }
+
+    public function test_pages_get_the_built_in_share_image_while_general_settings_has_none(): void
+    {
+        $out = $this->complete('<title>Contact</title>');
+
+        $this->assertStringContainsString('<meta property="og:image" content="' . asset(HeadTags::BUILT_IN_IMAGE) . '">', $out);
+        $this->assertFileExists(public_path(HeadTags::BUILT_IN_IMAGE));
+        $size = getimagesize(public_path(HeadTags::BUILT_IN_IMAGE));
+        $this->assertSame([1200, 630], [$size[0], $size[1]]);
     }
 
     public function test_it_never_repeats_a_tag_the_page_already_prints(): void

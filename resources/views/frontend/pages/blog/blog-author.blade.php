@@ -1,6 +1,8 @@
 @extends('frontend.frontend-page-master')
 @php
   $author_image = get_attachment_image_by_id($blogauthor->image,"full",false);
+  // No photo rather than a broken one when its file is missing from disk.
+  if (!empty($author_image['img_url']) && !file_exists(ltrim(rawurldecode((string) parse_url($author_image['img_url'], PHP_URL_PATH)), '/'))) { $author_image = []; }
    @endphp
 @section('page-title')
     {{__('Author:')}} {{' '.$author_name}}
@@ -531,7 +533,11 @@ span i {
 @foreach($all_author as $data)
         <!-- AUTHOR 1 -->
         <div class="author">
+            {{-- Skipped when the photo's file is missing from disk, which left a broken image. --}}
+            @php $other_photo = (string) get_attachment_image_url($data->image, 'grid'); @endphp
+            @if($other_photo !== '' && file_exists(ltrim(rawurldecode((string) parse_url($other_photo, PHP_URL_PATH)), '/')))
             {!! render_image_markup_by_attachment_id($data->image,null,'grid') !!}
+            @endif
             <!--<img src="https://www.go4database.com/assets/uploads/media-uploader/about-image-min1616328572.jpg" alt="">-->
             <div class="author-content">
                 <a href="{{route('frontend.author.single',$data->slug)}}">

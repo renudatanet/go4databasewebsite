@@ -1490,7 +1490,7 @@ function get_blog_category_by_id($id,$type = '',$class = ''){
     if (!empty($blog_cat)){
         $return_val = $blog_cat->name;
         if ($type == 'link' ){ 
-            $return_val = '<a class="'.$class.'" href="'.route('frontend.blog.category',['any' => Str::slug($blog_cat->name) ]).'">'.$blog_cat->name.'</a>';
+            $return_val = '<a class="'.$class.'" href="'.route('frontend.blog.category',['any' => $blog_cat->slug ?: Str::slug($blog_cat->name) ]).'">'.$blog_cat->name.'</a>';
         }
     }
 

@@ -100,11 +100,20 @@ final class HeadTags
         return '<meta property="' . $name . '" content="' . e($content) . '">';
     }
 
-    /** General Settings' site-wide Open Graph image, if one is set. */
+    /** The built-in share image, used while General Settings has none. */
+    public const BUILT_IN_IMAGE = 'assets/frontend/images/share-default.png';
+
+    /** General Settings' site-wide Open Graph image, else the built-in one. */
     private static function defaultImage(): string
     {
         $id = get_static_option('og_meta_image_for_site');
+        $set = $id ? (string) (get_attachment_image_by_id($id, 'full', true)['img_url'] ?? '') : '';
+        if ($set !== '') {
+            return $set;
+        }
+        // Live serves public_html (beside @core), locally it is public/.
+        $served = dirname(base_path()) . '/' . self::BUILT_IN_IMAGE;
 
-        return $id ? (string) (get_attachment_image_by_id($id, 'full', true)['img_url'] ?? '') : '';
+        return is_file($served) || is_file(public_path(self::BUILT_IN_IMAGE)) ? asset(self::BUILT_IN_IMAGE) : '';
     }
 }

@@ -75,6 +75,9 @@ use App\Services;
     @php
     $segments = request()->segments();
     $url = '';
+    // A step of the path is a link only when it has a page: many lists sit
+    // under a group (/list/healthcare/medical-billing/owner) with none.
+    $crumb_pages = array_change_key_case($listSlugSet, CASE_LOWER);
 @endphp
 
 <nav aria-label="breadcrumb">
@@ -96,10 +99,12 @@ use App\Services;
                 <li class="breadcrumb-item active" aria-current="page">
                     {{ $title }}
                 </li>
-            @else
+            @elseif($index === 0 || isset($crumb_pages[strtolower(implode('/', array_slice($segments, 1, $index)))]))
                 <li class="breadcrumb-item">
                     <a href="{{ url($url) }}">{{ $title }}</a>
                 </li>
+            @else
+                <li class="breadcrumb-item">{{ $title }}</li>
             @endif
 
         @endforeach
